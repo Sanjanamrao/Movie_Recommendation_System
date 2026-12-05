@@ -1,0 +1,50 @@
+[
+    {
+        "title": "Interstellar",
+        "description": "A team of astronauts travels through a wormhole near Saturn to find a new habitable planet and save humanity."
+    },
+    {
+        "title": "The Martian",
+        "description": "An astronaut is stranded alone on Mars after a space mission goes wrong. He must use science and engineering to survive."
+    },
+    {
+        "title": "Gravity",
+        "description": "Two astronauts struggle to survive in space after their spacecraft is destroyed during a mission."
+    },
+    {
+        "title": "Inception",
+        "description": "A skilled thief enters people's dreams to steal secrets and attempts to plant an idea inside someone's subconscious."
+    },
+    {
+        "title": "Titanic",
+        "description": "A young couple from different social backgrounds falls in love aboard a famous passenger ship during its tragic maiden voyage."
+    },
+    {
+        "title": "The Notebook",
+        "description": "A romantic drama about two young people who fall deeply in love despite differences in their social backgrounds and family opposition."
+    },
+    {
+        "title": "Avengers Endgame",
+        "description": "A group of superheroes reunites to reverse a catastrophic event and save the universe from a powerful enemy."
+    },
+    {
+        "title": "Iron Man",
+        "description": "A brilliant engineer builds a powerful armored suit and becomes a superhero who protects the world."
+    },
+    {
+        "title": "Jurassic Park",
+        "description": "Scientists create a theme park populated by genetically engineered dinosaurs, but the creatures escape and threaten the visitors."
+    },
+    {
+        "title": "The Conjuring",
+        "description": "Paranormal investigators help a family experiencing terrifying supernatural events in their farmhouse."
+    },
+    {
+        "title": "The Pursuit of Happyness",
+        "description": "A struggling father faces financial difficulties while working hard to build a better future for himself and his young son."
+    },
+    {
+        "title": "Finding Nemo",
+        "description": "A father fish travels across the ocean to find his missing son and encounters many adventures along the way."
+    }
+]
